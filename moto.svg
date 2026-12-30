@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 164" stroke="#15120f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="#ffc740">
+<path d="M9 97h36M21 109h50M5 121h15"/>
+<g transform="rotate(-5 55 80)"><rect x="19" y="49" width="63" height="48" rx="5" fill="#161411"/><path d="M21 56h58" stroke="#ffd055" stroke-width="3"/><text x="50" y="83" font-family="serif" font-weight="bold" font-style="italic" font-size="15" text-anchor="middle" stroke="none" fill="#ffd055">Arizona</text></g>
+<path d="M104 50q-29 7-26 42h39l4-37zM112 49l7-10 16 3-9 18z" fill="#fff1c9"/>
+<path d="M110 41q-7-35 24-34 23 1 23 23h-23l-4 17Z" fill="#171715"/><path d="M110 25q16-8 31-8" stroke="#ffcb39"/>
+<path d="M91 91l41 9-6 31h19" fill="none" stroke-width="15"/>
+<path d="M103 60l20 18 37-5" fill="none" stroke-width="13"/><path d="M103 60l20 18 31-5" fill="none" stroke="#ffce44" stroke-width="6"/>
+<path d="M76 97h38M153 70h17l17 68" fill="none" stroke-width="9"/>
+<path d="M29 135q-3-36 43-36 43 0 46 32h19q21-15 17-51h16l7 27q-25 8-30 31H43Z"/><path d="M158 125q25-38 55-2l-3 5q-24-14-49 4Z"/><circle cx="179" cy="76" r="10" fill="#fff5d1"/>
+</svg>

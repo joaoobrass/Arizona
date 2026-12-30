@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="180" viewBox="0 0 820 180" fill="none" stroke="#241b13" stroke-width="3" stroke-linejoin="round">
+<defs><g id="casa"><path d="M0 66 50 20 100 66H0M10 66V160H90V66M25 160V99H49V160M60 98H77V120H60Z"/><circle cx="50" cy="49" r="8"/></g><g id="poste"><path d="M0 160V47m-14 0h28l5-31h-38ZM-22 16 0 1 22 16Z"/></g></defs>
+<path d="M0 160H820M214 160V50H410V160M210 50V12H414V50ZM225 160V94H265V160M280 94H398V142H280ZM198 78 214 50H410L426 78ZM214 78l12-28m10 28 10-28m10 28 8-28m14 28 5-28m16 28 2-28m18 28-2-28m22 28-4-28m24 28-7-28m27 28-10-28m31 28-12-28"/>
+<text x="312" y="40" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="24" stroke="none" fill="#241b13">ARIZONA</text>
+<use href="#casa" x="35"/><use href="#poste" x="161"/><use href="#poste" x="470"/><use href="#casa" x="518"/><use href="#casa" x="630" y="30" transform="translate(126 8) scale(.8)"/><path d="M755 160V98m0 20c-70 0-23-93 0-93s70 93 0 93Z"/>
+</svg>

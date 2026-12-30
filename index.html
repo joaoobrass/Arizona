@@ -1,0 +1,112 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arizona Burger Club • Santa Rosa, RS</title>
+<meta name="description" content="Desde 2015 em Santa Rosa. Conheça os burgers do Arizona, explore as camadas e monte sua sacola para entrega ou retirada.">
+<meta name="theme-color" content="#11100e"><link rel="icon" href="logo.webp">
+<meta property="og:title" content="Arizona Burger Club • Santa Rosa"><meta property="og:image" content="./balcao.webp">
+
+<link rel="preload" href="anton.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="site.css?v=23"><link rel="stylesheet" href="clube.css?v=23"><link rel="stylesheet" href="recibo.css?v=23">
+<link rel="stylesheet" href="az.css"><style>
+body{margin:0}
+#intro{z-index:20;position:fixed;inset:0;background:#fff0d9;display:grid;place-content:center;justify-items:center;gap:20px;transition:opacity .25s}
+#intro img{width:min(48vmin,210px);aspect-ratio:1;transform:scale(.78)}
+.barra{width:min(65vw,260px);height:12px;border:3px solid #ab0805;border-radius:30px;padding:3px}
+.barra i{display:block;height:100%;background:#ffbd00;border-radius:inherit;transform-origin:left;transform:scaleX(0)}
+</style>
+<div id="intro" role="status" aria-label="Carregando Arizona Burger Club"><img src="logo.webp" alt="" fetchpriority="high"><div class="barra" aria-hidden="true"><i></i></div><span id="pct" style="font:22px Anton;color:#af0804;margin-top:-10px" aria-hidden="true">0%</span></div>
+<main inert>
+<button id="motionOn" hidden>▶ Ativar animações</button>
+<section id="inicio"><div class="ceu" aria-hidden="true"><i></i></div>
+<header>
+<a class="logo" href="#inicio" aria-label="Arizona Burger Club"></a>
+<a class="mobile" href="#cardapio">Cardápio</a><button class="mobile" id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 13H30"/><path d="M10 20H30"/><path d="M10 27H30"/></svg></button>
+<nav id="links"><a href="#clube">O Clube</a><a href="#preparo">Cozinha</a><a href="#cardapio">Cardápio</a><a href="#casa">A casa</a><a href="#entrega">Entrega</a></nav><button class="bag" aria-label="Abrir sacola" onclick="abrir()"><svg viewBox="0 0 40 44"><path fill="currentColor" d="M5 12h30l4 30H1Z"/><path d="M12 14V10a8 8 0 0116 0v4" stroke="currentColor" stroke-width="4" fill="none"/></svg><b id="count"></b></button>
+</header>
+<h1 aria-label="Arizona Burger Club, desde 2015">Arizona<br>Burger <br>Club</h1>
+<img class="food" fetchpriority="high" src="hero.webp" srcset="hero-sm.webp 680w, hero.webp 1200w" sizes="(max-width:720px) 96vw,50vw" alt="Burger com Catupiry empanado, alface, bacon e cheddar">
+<p class="right" aria-hidden="true">Desde <br><em>2015</em></p>
+<button class="run" aria-label="Rever abertura" onclick="replay()"><span>Santa Rosa, RS</span></button>
+<a class="cta" href="#cardapio">Ver<br>cardápio</a><a class="hint" href="#clube">Conheça o Clube →</a>
+</section>
+<section id="clube" class="chapter"><figure><img loading="lazy" src="balcao.webp" alt="Burger em frente ao neon da hamburgueria"></figure>
+<div><small>SANTA ROSA • RIO GRANDE DO SUL</small><h2>De casa<br>desde 2015.</h2>
+<p>O Ring of Fire está no cardápio desde o começo. Cebola dourada, bacon e uma porção de onion rings contam um pouco da história do Arizona.</p>
+<a href="#preparo">Vem pra cozinha →</a> <a class="direto" href="#cardapio">Ir ao cardápio →</a></div></section>
+<section id="preparo"><div class="chapter pin"><div><small>NA COZINHA DO ARIZONA</small><h2>Da chapa<br> pro pão.</h2><div class="options"><button aria-pressed="false">01 &nbsp; Chapa</button><button aria-pressed="false">02 &nbsp; Empanado</button><button aria-pressed="false">03 &nbsp; Montagem</button><button aria-pressed="false">04 &nbsp; Embalagem</button></div><div aria-live="polite"><p>A carne encontra a chapa quente. É daí que vem a crostinha dourada nas bordas do burger.</p><p>Por fora, uma casquinha que estala. Por dentro, o Catupiry cremoso.</p><p>O bacon vai sobre o cheddar derretido. Depois entram o Catupiry empanado e as folhas de alface.</p><p>Na sacola vão o burger e os acompanhamentos que você escolher. Próxima parada, sua mesa.</p></div><a href="#cardapio">Ir ao cardápio →</a></div><figure><div><img loading="lazy" src="chapa.webp" alt="Carne na chapa"></div><div><img loading="lazy" src="empanado.webp" alt="Catupiry empanado"></div><div><img loading="lazy" src="balcao.webp" alt="Burger montado"></div><div><img loading="lazy" src="sacola.webp" alt="Embalagens do Arizona"></div></figure></div></section>
+<section id="anatomia"><div class="pin chapter"><div><small>CATUPIRY EMPANADO • RAIO X</small><h2>Camada por <br>camada.</h2><p>Uma camada dourada de Catupiry empanado entre a alface e o bacon. Abra o burger pra ver onde entra cada ingrediente.</p><div class="pedidoOriginal"><button id="montar" aria-controls="stack" class="pill">Abrir o lanche</button><button id="quero" class="pill" aria-haspopup="dialog">Quero esse lanche <b></b></button></div><a class="direto" href="#cardapio">Ir ao cardápio →</a></div><button id="stack" aria-label="Abrir o lanche"></button></div></section>
+<section id="turma" class="chapter"><figure><img loading="lazy" src="turma.webp" alt="Amigos dividindo burgers e fritas"><figcaption>Quem vai dividir as fritas?</figcaption></figure><div><small>AZ • BURGER CLUB</small><h2>Chama<br>a turma.</h2><p>Tem quem peça o mesmo burger desde 2015. Tem quem queira experimentar cada novidade. Em toda mesa tem alguém de olho na última frita.</p><a href="#cardapio">Escolher meu favorito →</a></div></section>
+<section id="cardapio" tabindex="-1"><div class="menuhead"><h2>Cardápio</h2></div><p class="demo">Seleção ilustrativa. Confira os preços e a disponibilidade no <a href="https://arizonaburgerclub.menudino.com/" target="_blank" rel="noopener">cardápio oficial →</a></p><div id="cards"></div></section>
+<section class="chapter" id="casa"><div><small>ARIZONA BURGER CLUB • CENTRO</small><h2>Aqui em<br>Santa Rosa.</h2><p>Av. Santa Cruz, 1030 • Santa Rosa, RS<br>Terça a domingo, a partir das 18h30<br>WhatsApp (55) 3512-5547</p><div class="options"><button>Fachada</button><button>Retirada</button></div><a class="rota" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Santa+Cruz+1030+Santa+Rosa+RS" target="_blank" rel="noopener">Como chegar →</a></div><figure><div><img loading="lazy" src="fachada.webp" alt="Ilustração da fachada do Arizona"></div><div><img loading="lazy" src="sacola.webp" alt="Sacola para retirada"></div></figure></section>
+<section class="chapter road" id="entrega"><small>DELIVERY • TAKE OUT</small><h2>Na sua porta ou no balcão?</h2><p>Monte a sacola e escolha entrega ou retirada. Consulte o prazo e o valor com a equipe pelo WhatsApp.</p><a href="#cardapio">Montar meu pedido →</a><div class="city"></div><div class="scooter"><img alt="Moto do Arizona" src="moto.svg"><i class="traseira"></i><i class="dianteira"></i></div></section>
+<section class="atalhos" aria-label="Explore o Arizona"><a href="#preparo" ><div><strong>Bastidores</strong><span>Da chapa à embalagem</span></div><img loading="lazy" src="chapa.webp" alt=""></a><a href="https://www.instagram.com/arizonaburgerclub/" target="_blank" rel="noopener"><div><strong>Instagram</strong><span>@arizonaburgerclub</span></div><img loading="lazy" src="balcao.webp" alt=""></a><a href="https://arizonaburgerclub.menudino.com/" target="_blank" rel="noopener"><div><strong>MenuDino</strong><span>Ver o cardápio oficial</span></div><img loading="lazy" src="sacola.webp" alt=""></a><a href="#socio" onclick="socio.showModal();return false"><div><strong>Entre pro Club</strong><span>Faça uma carteirinha de lembrança</span></div><img loading="lazy" src="logo.webp" alt=""></a></section><footer id="final"><div id="assinatura"></div><button onclick="replay()">Rever abertura →</button><a href="#inicio">Voltar ao topo →</a><button id="motionReset" hidden>Usar movimento do aparelho</button><small class="credito">Demonstração independente de portfólio • Imagens ilustrativas • Sem venda pelo site</small></footer>
+<button hidden id="resumo" onclick="abrir()"><span></span><strong>Ver sacola →</strong></button>
+</main>
+<dialog id="socio" aria-label="Carteirinha"><form id="ficha"><h3>Entre pro Club</h3><p>Uma lembrança pra imprimir. O nome fica só nesta página.</p><label>Nome ou apelido <input required maxlength="22" pattern=".*\S.*" id="nome"></label><button class="pill">Criar carteirinha</button></form><div id="ticket" hidden><div><img width="90" src="logo.webp" alt=""><h3>Arizona Burger Club</h3><b id="titular"></b><p>Santa Rosa • Desde 2015</p></div><button onclick="print()">Imprimir</button> · <button onclick="ticket.hidden=true;ficha.hidden=false">Editar</button></div></dialog>
+<dialog id="cart" aria-label="Seu pedido"></dialog>
+<script>
+const intro=document.querySelector('#intro'),main=document.querySelector('main')
+const face=intro.querySelector('img'),fill=intro.querySelector('i')
+const systemMotion=matchMedia('(prefers-reduced-motion: reduce)')
+let customMotion=false
+try{customMotion=localStorage.getItem('azMotion')==='on'}catch{}
+const reduced={get matches(){return !customMotion && systemMotion.matches}}
+const activate=document.querySelector('#motionOn'),resetMotion=document.querySelector('#motionReset')
+function setupMotion(){
+ activate.hidden=!reduced.matches
+ resetMotion.hidden=!customMotion
+ if(!customMotion)return
+ for(const sheet of document.styleSheets){
+   if(sheet.href && new URL(sheet.href).origin!==location.origin)continue
+   for(const rule of sheet.cssRules){
+    if(rule.type!==CSSRule.MEDIA_RULE || !rule.conditionText.includes('prefers-reduced-motion'))continue
+    rule.media.mediaText=rule.conditionText.includes('no-preference')?'all':rule.conditionText.includes('max-height')?'(max-height:609px)':'not all'
+   }
+ }
+}
+activate.onclick=()=>{
+ customMotion=true
+ try{localStorage.setItem('azMotion','on')}catch{}
+ setupMotion()
+ window.scrollTo({top:0,behavior:'instant'})
+ replay()
+}
+resetMotion.onclick=()=>{
+ try{localStorage.removeItem('azMotion')}catch{}
+ location.reload()
+}
+systemMotion.addEventListener('change',()=>{
+ activate.hidden=!reduced.matches
+ if(reduced.matches && main.inert)skip()
+})
+setupMotion()
+let frame,timer
+function replay(manual=true){
+ cancelAnimationFrame(frame)
+ clearTimeout(timer)
+ main.inert=true;main.classList.remove("ready")
+ intro.style.display='grid'
+ intro.style.opacity=1
+ const percent=intro.querySelector('#pct')
+ percent.textContent='0%'
+ fill.style.transform='scaleX(0)'
+ if(reduced.matches)return skip()
+ let start
+ function tick(now){
+   start ??= now
+   const elapsed=Math.min(now-start,3000)
+   const pulse=(1-Math.cos(elapsed*Math.PI/1500))/2
+   const size=.78+.32*pulse
+   face.style.transform='scale('+size+')'
+   fill.style.transform='scaleX('+elapsed/3000+')'
+   percent.textContent=Math.floor(elapsed/30)+'%'
+   if(elapsed<3000)frame=requestAnimationFrame(tick)
+   else{
+     main.classList.add("ready");intro.style.opacity=0
+     timer=setTimeout(()=>{intro.style.display='none';main.inert=false;revealMenu()},250)
+   }
+ }
+ frame=requestAnimationFrame(tick)
+}
+function skip(){cancelAnimationFrame(frame);clearTimeout(timer);intro.style.display='none';main.inert=false;main.classList.add('ready');revealMenu()}
+addEventListener('DOMContentLoaded',()=>reduced.matches?skip():replay(false))
+</script>
+<script src="recibo.js?v=23"></script><script src="cart.js?v=23"></script><script src="clube.js?v=23"></script></html>
